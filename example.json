@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {
+      "years": 0,
+      "discount_factor": 1
+    },
+    {
+      "years": 1,
+      "discount_factor": 0.95
+    },
+    {
+      "years": 3,
+      "discount_factor": 0.85
+    }
+  ],
+  "quote_convention": "annual-effective",
+  "observed_forward_rates": [
+    0.0526,
+    0.057
+  ],
+  "quote_tolerance_bp": 2
+}
